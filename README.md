@@ -1,53 +1,16 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=2800&color=00C2FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;Messenger+Automation+System;Fast+%7C+Stable+%7C+Efficient" />
-</p><p align="center">
-  <img src="https://img.shields.io/github/stars/Darkstar-xd/E2E-TOOL?style=flat-square">
-  <img src="https://img.shields.io/github/forks/Darkstar-xd/E2E-TOOL?style=flat-square">
-  <img src="https://img.shields.io/badge/python-3.10+-blue?style=flat-square">
-  <img src="https://img.shields.io/badge/selenium-automation-green?style=flat-square">
+  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=2800&color=00C2FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;Messenger+Automation;Fast+%7C+Stable+%7C+Powerful" />
 </p>---
 
 DARKSTAR E2E TOOL
 
-A lightweight and powerful Facebook Messenger automation tool built with Python and Selenium.
+All-in-One Facebook Messenger Automation Tool for Termux | Fast | Stable | Powerful
 
 ---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="500">
-</p>---
+🚀 Full Setup (Termux)
 
-Features
-
-- Single cookie login
-- Multiple cookies support
-- Automatic message sending
-- Message file support
-- Target UID / group messaging
-- Adjustable delay (speed control)
-- Smart retry system
-- Prefix (custom name) support
-- Live message status output
-- Continuous messaging loop
-- E2E chat support
-- Inbox chat support (group & personal)
-
----
-
-Installation
-
-Clone Repository
-
-git clone https://github.com/Darkstar-xd/E2E-TOOL.git
-cd E2E-TOOL
-
-Install Requirements
-
-pip install -r requirements.txt
-
----
-
-Termux Full Setup
+Copy this command:
 
 pkg update && pkg upgrade -y && \
 pkg install x11-repo tur-repo -y && \
@@ -58,19 +21,27 @@ pip install requests colorama rich pyfiglet selenium
 
 ---
 
-Run Tool
+📦 Install Tool
+
+rm -rf E2E-TOOL
+git clone https://github.com/Darkstar-xd/E2E-TOOL.git
+cd E2E-TOOL
+
+---
+
+▶️ Run Tool
 
 python Run.py
 
 ---
 
-Install Packages (Alternative)
+📥 Install Requirements (Alternative)
 
-pip install requests colorama rich pyfiglet selenium
+pip install -r requirements.txt
 
 ---
 
-File Format
+📂 File Format
 
 Cookies File
 
@@ -85,47 +56,46 @@ This is automated message
 
 ---
 
-Usage
+⚙️ Features
 
-1. Select cookie mode (single or multiple)
-2. Login using cookies
-3. Choose chat type (E2E or inbox)
-4. Enter target UID or group ID
+- Single & multi cookie login
+- Auto message sender
+- Message file support
+- Target UID / group messaging
+- Adjustable speed
+- Smart retry system
+- Prefix name support
+- Live console output
+- Continuous messaging loop
+- E2E & Inbox chat support
+
+---
+
+🧠 Usage
+
+1. Select cookie mode
+2. Login with cookies
+3. Choose chat type
+4. Enter UID / Group ID
 5. Load message file
-6. Set delay and prefix (optional)
-7. Start sending messages
+6. Set delay & prefix
+7. Start sending
 
 ---
 
-Requirements
-
-- Python 3.10+
-- Firefox browser
-- Geckodriver
-
----
-
-Notes
-
-- Use valid and fresh cookies
-- Keep delay to avoid rate limits
-- Stable internet connection required
-
----
-
-Preview
+📸 Preview
 
 <p align="center">
   <img src="https://media.giphy.com/media/QBd2kLB5qDmysEXre9/giphy.gif" width="500">
 </p>---
 
-Developer
+👨‍💻 Developer
 
 Darkstar
 https://github.com/Darkstar-xd
 
 ---
 
-Disclaimer
+⚠️ Disclaimer
 
-This project is for educational purposes only. Use responsibly.
+This tool is for educational purposes only.
