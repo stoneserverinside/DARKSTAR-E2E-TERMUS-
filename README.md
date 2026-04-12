@@ -1,73 +1,71 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=00F7FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;FACEBOOK+MESSENGER+AUTOMATION;FAST+%7C+SMART+%7C+POWERFUL" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=FF00FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;ANIME+POWERED+AUTOMATION;FAST+%7C+SMART+%7C+DEADLY" />
 </p><p align="center">
   <img src="https://img.shields.io/github/stars/Darkstar-xd/E2E-TOOL?style=for-the-badge">
   <img src="https://img.shields.io/github/forks/Darkstar-xd/E2E-TOOL?style=for-the-badge">
-  <img src="https://img.shields.io/github/license/Darkstar-xd/E2E-TOOL?style=for-the-badge">
   <img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Selenium-Automation-green?style=for-the-badge">
 </p>---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="600">
+  <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="600">
 </p>---
 
 🚀 DARKSTAR E2E TOOL
 
-«⚡ A powerful and modern Facebook Messenger Automation Tool built with Python & Selenium.»
+«⚡ Anime Style Facebook Messenger Automation Tool»
 
 ---
 
-✨ Features
+✨ FEATURES
 
 - 🍪 Single Cookie Login
-- 📂 Multiple Cookies Support
+- 📂 Multi Cookie Support
 - 🔁 Auto Cookie Rotation
-- 💬 Automated Message Sending
-- 🧾 Message File Support
-- 🎯 Target UID / Group Messaging
-- ⚡ Adjustable Speed Control
-- 🧠 Smart Retry System
-- 🏷️ Custom Prefix (Haters Name)
-- 📊 Live Message Status Output
-- 🎨 Modern Rich Console UI
-- 🔄 Continuous Messaging Loop
+- 💬 Auto Message Sender
+- 📂 Message File Loader
+- 🎯 UID / Group Target
+- ⚡ Speed Control System
+- 🧠 Smart Retry Logic
+- 🏷️ Custom Prefix Name
+- 📊 Live Console Output
+- 🎨 Rich UI Interface
+- 🔄 Continuous Loop Messaging
 - 🧩 E2E Chat Support
-- 📥 Inbox Chat Support (Group + Personal)
+- 📥 Inbox Chat (Group + Personal)
 
 ---
 
-📦 Installation
+⚙️ 🔥 TERMUX FULL SETUP (ONE COMMAND)
 
-🔽 Clone Repository
-
-git clone https://github.com/Darkstar-xd/E2E-TOOL.git
-cd E2E-TOOL
-
----
-
-📥 Install Dependencies
-
-pip install -r requirements.txt
+pkg update && pkg upgrade -y && \
+pkg install x11-repo tur-repo -y && \
+pkg install python -y && \
+pkg install firefox -y && \
+pkg install geckodriver -y && \
+pip install requests colorama rich pyfiglet selenium
 
 ---
 
-▶️ Run Tool
+📦 INSTALL TOOL
+
+git clone https://github.com/Darkstar-xd/E2E-TOOL.git && cd E2E-TOOL
+
+---
+
+▶️ RUN TOOL
 
 python Run.py
 
 ---
 
-⚙️ Requirements
+📥 INSTALL PACKAGES (ALTERNATIVE)
 
-- ✅ Python 3.10+
-- ✅ Firefox Browser Installed
-- ✅ Geckodriver Installed
-- ✅ Valid Facebook Cookies
+pip install requests colorama rich pyfiglet selenium
 
 ---
 
-📂 File Format Examples
+📂 FILE FORMAT
 
 🍪 Cookies File
 
@@ -79,71 +77,61 @@ c_user=yyyy; xs=yyyy;
 💬 Messages File
 
 Hello 👋
-How are you?
-This is automated message 🚀
+This is auto message 🔥
+Spam test 😎
 
 ---
 
-🧠 Usage Guide
+🧠 HOW TO USE
 
-1. Select Single or Multiple Cookies
-2. Login using cookies
-3. Choose Chat Type (E2E / Inbox)
-4. Enter Target UID / Group ID
-5. Load your message file
-6. Set delay speed & prefix name
-7. Start sending messages 🚀
+1. Select cookie mode
+2. Login with cookies
+3. Choose chat type
+4. Enter UID / Group ID
+5. Load messages
+6. Set speed & prefix
+7. Start sending 🚀
 
 ---
 
-📊 Output System
+📊 OUTPUT SYSTEM
 
-- ✅ Message Sent Status
-- ❌ Failed Message Retry
-- 📈 Message Counter
+- ✅ Message Sent
+- ❌ Failed Retry
+- 📈 Counter
 - ⏱️ Time Logs
-- 🔄 Live Console Updates
+- 🔄 Live Updates
 
 ---
 
-📸 Preview
+🎌 SYSTEM STATUS
 
-<p align="center">
-  <img src="https://media.giphy.com/media/QBd2kLB5qDmysEXre9/giphy.gif" width="600">
-</p>---
-
-⚠️ Notes
-
-- Use fresh cookies for best performance
-- Keep delay time safe to avoid limits
-- Ensure stable internet connection
+- ✅ Termux Ready
+- ✅ Firefox Installed
+- ✅ Driver Working
+- ✅ Packages Installed
+- ✅ Tool Ready
 
 ---
 
-👨‍💻 Developer
+👨‍💻 DEVELOPER
 
-- 👤 Darkstar
-- 🌐 GitHub: https://github.com/Darkstar-xd
-
----
-
-❤️ Support
-
-If you like this project:
-
-⭐ Star the repository
-🔥 Share with others
-💬 Give feedback
+Darkstar
+GitHub: https://github.com/Darkstar-xd
 
 ---
 
-⚠️ Disclaimer
+❤️ SUPPORT
 
-This project is for educational purposes only.
-Use responsibly.
+⭐ Star the repo
+🔥 Share it
+💬 Feedback
 
 ---
 
-<p align="center">
-🔥 FAST • SMART • POWERFUL 🔥
-</p>
+⚠️ DISCLAIMER
+
+For educational purposes only.
+
+---
+
