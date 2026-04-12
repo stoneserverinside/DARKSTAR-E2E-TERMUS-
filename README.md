@@ -21,6 +21,7 @@ pkg install firefox -y && \
 pkg install geckodriver -y && \
 pip install requests colorama rich pyfiglet selenium
 
+```
 ---
 
 📦 Install Tool
