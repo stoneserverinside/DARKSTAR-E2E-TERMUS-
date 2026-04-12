@@ -12,6 +12,8 @@ All-in-One Facebook Messenger Automation Tool for Termux | Fast | Stable | Power
 
 Copy this command:
 
+```bash
+
 pkg update && pkg upgrade -y && \
 pkg install x11-repo tur-repo -y && \
 pkg install python -y && \
