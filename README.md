@@ -26,9 +26,18 @@ pip install requests colorama rich pyfiglet selenium
 
 📦 Install Tool
 
+```bash
+
 rm -rf E2E-TOOL
 git clone https://github.com/Darkstar-xd/E2E-TOOL.git
 cd E2E-TOOL
+
+pip -r requirements.txt
+
+python Run.py
+
+
+```
 
 ---
 
