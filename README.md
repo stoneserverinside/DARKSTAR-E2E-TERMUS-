@@ -1,42 +1,50 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=28&duration=3000&color=FF00FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;ANIME+POWERED+AUTOMATION;FAST+%7C+SMART+%7C+DEADLY" />
-</p><p align="center">
-  <img src="https://img.shields.io/github/stars/Darkstar-xd/E2E-TOOL?style=for-the-badge">
-  <img src="https://img.shields.io/github/forks/Darkstar-xd/E2E-TOOL?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Selenium-Automation-green?style=for-the-badge">
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&duration=2500&color=6A5ACD&center=true&vCenter=true&width=600&lines=DARKSTAR+E2E+TOOL;Messenger+Automation;Fast+and+Reliable" />
 </p>---
+
+DARKSTAR E2E TOOL
+
+A powerful and lightweight Facebook Messenger automation tool built with Python and Selenium.
+
+---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/3o7TKtnuHOHHUjR38Y/giphy.gif" width="600">
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="500">
 </p>---
 
-🚀 DARKSTAR E2E TOOL
+Features
 
-«⚡ Anime Style Facebook Messenger Automation Tool»
-
----
-
-✨ FEATURES
-
-- 🍪 Single Cookie Login
-- 📂 Multi Cookie Support
-- 🔁 Auto Cookie Rotation
-- 💬 Auto Message Sender
-- 📂 Message File Loader
-- 🎯 UID / Group Target
-- ⚡ Speed Control System
-- 🧠 Smart Retry Logic
-- 🏷️ Custom Prefix Name
-- 📊 Live Console Output
-- 🎨 Rich UI Interface
-- 🔄 Continuous Loop Messaging
-- 🧩 E2E Chat Support
-- 📥 Inbox Chat (Group + Personal)
+- Single cookie login
+- Multiple cookies support
+- Automatic message sending
+- Message file support
+- Target UID / group messaging
+- Adjustable delay (speed control)
+- Smart retry system
+- Prefix (custom name) support
+- Live message status output
+- Continuous messaging loop
+- Supports E2E chat
+- Supports inbox chat (group & personal)
 
 ---
 
-⚙️ 🔥 TERMUX FULL SETUP (ONE COMMAND)
+Installation
+
+Clone Repository
+
+git clone https://github.com/Darkstar-xd/E2E-TOOL.git
+cd E2E-TOOL
+
+---
+
+Install Requirements
+
+pip install -r requirements.txt
+
+---
+
+Termux Full Setup
 
 pkg update && pkg upgrade -y && \
 pkg install x11-repo tur-repo -y && \
@@ -47,91 +55,76 @@ pip install requests colorama rich pyfiglet selenium
 
 ---
 
-📦 INSTALL TOOL
-
-git clone https://github.com/Darkstar-xd/E2E-TOOL.git && cd E2E-TOOL
-
----
-
-▶️ RUN TOOL
+Run Tool
 
 python Run.py
 
 ---
 
-📥 INSTALL PACKAGES (ALTERNATIVE)
+Alternative Package Install
 
 pip install requests colorama rich pyfiglet selenium
 
 ---
 
-📂 FILE FORMAT
+File Format
 
-🍪 Cookies File
+Cookies File
 
 c_user=xxxx; xs=xxxx;
 c_user=yyyy; xs=yyyy;
 
 ---
 
-💬 Messages File
+Messages File
 
-Hello 👋
-This is auto message 🔥
-Spam test 😎
-
----
-
-🧠 HOW TO USE
-
-1. Select cookie mode
-2. Login with cookies
-3. Choose chat type
-4. Enter UID / Group ID
-5. Load messages
-6. Set speed & prefix
-7. Start sending 🚀
+Hello
+How are you?
+This is automated message
 
 ---
 
-📊 OUTPUT SYSTEM
+Usage
 
-- ✅ Message Sent
-- ❌ Failed Retry
-- 📈 Counter
-- ⏱️ Time Logs
-- 🔄 Live Updates
-
----
-
-🎌 SYSTEM STATUS
-
-- ✅ Termux Ready
-- ✅ Firefox Installed
-- ✅ Driver Working
-- ✅ Packages Installed
-- ✅ Tool Ready
+1. Select cookie mode (single or multiple)
+2. Login using cookies
+3. Choose chat type (E2E or inbox)
+4. Enter target UID or group ID
+5. Load message file
+6. Set delay and prefix (optional)
+7. Start sending messages
 
 ---
 
-👨‍💻 DEVELOPER
+Requirements
+
+- Python 3.10+
+- Firefox browser
+- Geckodriver
+
+---
+
+Notes
+
+- Use valid and fresh cookies
+- Keep delay to avoid rate limits
+- Stable internet connection required
+
+---
+
+Preview
+
+<p align="center">
+  <img src="https://media.giphy.com/media/QBd2kLB5qDmysEXre9/giphy.gif" width="500">
+</p>---
+
+Developer
 
 Darkstar
 GitHub: https://github.com/Darkstar-xd
 
 ---
 
-❤️ SUPPORT
+Disclaimer
 
-⭐ Star the repo
-🔥 Share it
-💬 Feedback
-
----
-
-⚠️ DISCLAIMER
-
-For educational purposes only.
-
----
-
+This project is for educational purposes only. Use responsibly.
