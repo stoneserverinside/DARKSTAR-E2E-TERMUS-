@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=2800&color=00C2FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;Messenger+Automation;Fast+%7C+Stable+%7C+Powerful" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=50&duration=2800&color=00C2FF&center=true&vCenter=true&width=700&lines=DARKSTAR+E2E+TOOL;Messenger+Automation;Fast+%7C+Stable+%7C+Powerful" />
 </p>---
 
 DARKSTAR E2E TOOL
